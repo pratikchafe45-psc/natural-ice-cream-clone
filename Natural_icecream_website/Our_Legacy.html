@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <!--footer links-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        /* Our legacy */
+
+/* SECTION */
+.legacy-section{
+  background:#eef3d4;
+  padding:120px 0;
+  position:relative;
+  overflow:hidden;
+}
+
+/* LEFT SIDE */
+.left-area{
+  position:relative;
+  height:500px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.founder-img{
+  width:400px;
+  margin-left: 300px;
+  max-width:100%;
+  z-index:2;
+  justify-content: center;
+}
+
+.founder-text{
+  position:absolute;
+  bottom:30px;
+  text-align:center;
+  color: rgb(28, 28, 28);
+  width:100%;
+  font-weight:600;
+  margin-left: -180px;
+}
+
+/* RIGHT SIDE QUOTE */
+.quote-wrapper{
+ position:absolute;
+  left:50%;          /* START from center */
+  top:50%;
+  transform:translateY(-50%);
+  width:50%;     
+}
+
+.quote-box{
+  background:#0ea646;
+  color:#fff;
+  padding:90px 80px;
+  width: 880px;
+  height: 450px;
+  border-radius:0 0 0 300px;
+}
+
+.quote{
+  font-size:34px;
+  font-weight:600;
+  line-height:1.4;
+}
+
+.quote-author{
+  margin-top:20px;
+  font-size:15px;
+}
+
+/* RESPONSIVE */
+@media(max-width:992px){
+  .quote-wrapper{
+    position:static;
+    transform:none;
+    width:100%;
+    margin-top:50px;
+  }
+  
+}
+
+.quote-line{
+  position:absolute;
+  left:0;            /* EXACT left of quote box */
+  top:50%;
+  transform:translateY(-50%);
+  width:3px;
+  height:260px;
+  background:#1e8e3e;
+}
+
+.quote-dot{
+  position:absolute;
+  left:-7px;
+  width:16px;
+  height:16px;
+  border-radius:50%;
+  border:3px solid #1e8e3e;
+  background:#eef3d4;
+}
+
+.quote-dot.top{ top:calc(50% - 130px); }
+.quote-dot.bottom{ top:calc(50% + 130px); }
+
+
+/* OUR HISTORY SECTION */
+.history-section{
+  background:#eef3d4;
+  padding:0 0;
+  position:relative;
+  padding-left: 150px;
+}
+
+/* LEFT IMAGE */
+.history-left{
+  display:flex;
+  justify-content:center;
+}
+
+.history-img{
+  max-width:80%;
+ 
+}
+
+/* RIGHT SIDE */
+.history-right{
+  position:relative;
+  padding-left:30px;
+}
+
+
+.history-content{
+  margin-top: -200px;
+}
+/* TEXT */
+.history-content h5{
+  font-weight:700;
+  margin-bottom:px;
+  color: #232222;
+}
+
+.history-content p{
+  max-width:420px;
+  line-height:1.6;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .history-right{
+    padding-left:30px;
+    margin-top:40px;
+  }
+
+}
+
+.idea-section{
+  background:#eef3d4;
+  padding:20px 0;
+  position:relative;
+}
+
+/* IMAGE */
+.idea-img{
+  max-width:80%;
+}
+
+/* TEXT */
+
+.idea-left h5{
+  font-weight:700;
+  margin-bottom:15px;
+  color: #383737;
+}
+
+.idea-left p{
+  max-width:420px;
+  margin:auto;
+  line-height:1.6;
+}
+
+.textbox{
+  margin-top: -250px;
+}
+
+
+.timeline-section{
+  position:relative;
+  padding:20px 0;
+  background:#eef3d4;
+}
+
+/* TEXT WIDTH */
+
+.journey-left p,
+.right-text p{
+  max-width:380px;
+  margin:auto;
+  line-height:1.6;
+}
+.journey-img{
+  height: 400px;
+  width: 400px;
+}
+.lefttext{
+  margin-top: -200px;
+}
+
+.journey-section{
+    background:#eef3d4;     /* light green background */
+    position:relative;
+    padding:80px 0;
+}
+
+/* Left text */
+.journey-section p{
+    font-size:16px;
+    line-height:1.7;
+    color:#333;
+    margin-top:0;
+}
+
+
+
+
+
+/* spacing between sections */
+.journey-section .row{
+    margin-bottom:80px;
+}
+.timeline-section{
+    background:#eef3d4;
+    padding:0px 0;
+    position:relative;
+}
+
+
+/* spacing */
+.timeline-row{
+    margin-bottom:120px;
+}
+
+.timeline-row h5{
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.timeline-row p{
+    line-height:1.7;
+}
+
+
+.final-story-section{
+    margin-top:-120px;
+    padding-top:0;
+    height: 10%;
+    background: #eef3d4;
+}
+
+/* bootstrap default spacing removal */
+.final-story-section .container-fluid{
+    padding:0;
+}
+
+.final-story-section .row{
+    margin:0;
+}
+
+/* image wrapper */
+.image-wrapper{
+    position:relative;
+    padding:0;
+    text-align:right;
+    
+}
+
+.image-wrapper img{
+    width:65%;
+    display:inline-block;
+    position: relative;
+    z-index: 2;
+    margin:auto;
+    margin-bottom: 175px;
+}
+
+/* green box */
+.story-green-box{
+    position:absolute;
+    bottom:0;
+    left:0;
+    width:100%;
+    height: 70%;
+    background:#199c43;
+    padding:30px;
+    border-top-right-radius:120px;
+    z-index: 1;
+    display: flex;
+    justify-content: flex-end;
+    text-align: right;
+    align-items: flex-end;
+}
+.story-text {
+      width: 420px;
+      padding-left: 0px;
+      margin-left: 70px;
+      margin-top: -150px;
+    }
+
+    .story-text h4 {
+      font-weight: 800;
+      font-size: 18px;
+      margin-bottom: 15px;
+    }
+
+    .story-text p {
+      font-size: 15px;
+      line-height: 1.8;
+      color: #333;
+    }
+
+    @media (max-width: 768px) {
+      .timeline-line,
+      .timeline-dot,
+      .timeline-connector,
+      .timeline-dot-outline {
+        display: none;
+      }
+
+      .story-text {
+        width: 100%;
+        padding-left: 0;
+        margin-top: 30px;
+      }
+    }
+    </style>
+
+</head>
+<body class="body">
+  <section class="header text-center py-1">
+  *This is only a brand name and does not represent its true nature.
+</section>
+
+<section>          
+    <nav class="navbar navbar-light bg-light p-3">
+ <div class="d-flex align-items-center ms-5">
+        <img src="logo-removebg-preview.png" alt="Logo" height="60px">
+        <button class="btn btn-success ms-3" style="background-color: green ;" >Order Now</button>
+      </div>
+    <form class="d-flex  me-5" style="height: 55px; width: 500px;">
+      <input class="form-control me-2" type="search" placeholder="I'am looking for..." aria-label="Search">
+      <button class="btn btn-outline-success" type="submit"><i class='fas fa-search'></i></button>
+    </form>
+  </div>
+</nav>
+</section>
+
+
+<!--Navbar-->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+
+      <!-- Centered nav items -->
+      <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+        <ul class="navbar-nav text-center">
+          <li class="nav-item mx-3">
+            <a class="nav-link active" href="Tree_To_Treat.html">Tree To Treat</a>
+          </li>
+          <li class="nav-item mx-3">
+            <a class="nav-link text-light" href="Our_Legacy.html">Our Legacy</a>
+          </li>
+          <li class="nav-item dropdown mx-3">
+          <li class="menu-item menu-item-has-children product-menu mx-2">
+            <a class="nav-link active" href="Products.html">
+              Products <span class="arrow-icon">▼</span>
+            </a>
+
+            <!-- ICON DROPDOWN -->
+            <div class="product-dropdown">
+              <a href="RoundTheYear.html" class="product-item">
+                <img src="https://naturalicecreams.in/wp-content/uploads/2021/09/Year-Round.png">
+                <span>Round The Year</span>
+              </a>
+
+              <a href="festiveSpecial.html" class="product-item">
+                <img src="https://naturalicecreams.in/wp-content/uploads/2021/09/Festive-1.png">
+                <span>Festive Special</span>
+              </a>
+
+              <a href="Seasonal.html" class="product-item">
+                <img src="https://naturalicecreams.in/wp-content/uploads/2021/09/Seasonal-2.png">
+                <span>Seasonal</span>
+              </a>
+
+              <a href="NoAddedSugar.html" class="product-item">
+                <img src="https://naturalicecreams.in/wp-content/uploads/2021/09/nosuger.png">
+                <span>No Added Sugar</span>
+              </a>
+
+              <a href="berryFestival.html" class="product-item">
+                <img src="https://naturalicecreams.in/wp-content/uploads/2021/09/Berry-1.png">
+                <span>Berry Festival</span>
+              </a>
+            </div>
+          </li>
+          <li class="nav-item mx-3">
+            <a class="nav-link text-light" href="Malai_Magic.html">Malai Magic</a>
+          </li>
+          <li class="nav-item mx-3">
+            <a class="nav-link text-light" href="Franchise_Queries.html">Franchise Queries</a>
+          </li>
+          <li class="nav-item mx-3">
+            <a class="nav-link text-light" href="Store_Locator.html">Store Locator</a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+
+      <!-- Carasoul -->
+
+    <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://naturalicecreams.in/wp-content/uploads/2026/01/Tree-To-Treat-Website_-Assets_Our-Legacy-Page-Banner-image-2560-%C3%97-1152-px.png" class="d-block w-100" alt="...">
+    </div>
+  </div>
+</div>
+ 
+
+<section class="legacy-section">
+
+ 
+  <div class="container-fluid">
+    <div class="row">
+
+      <!-- LEFT IMAGE -->
+      <div class="col-md-6 left-area">
+        <img
+          src="https://naturalicecreams.in/wp-content/uploads/2026/01/Tree-To-Treat-Website_-Assets_Our-founder-image-972-%C3%97-1149-px.png"
+          class="founder-img"
+          alt="Founder">
+
+       
+      </div>
+ <div class="founder-text">
+          <div>OUR FOUNDER</div>
+          <div>MR. RAGHUNANDAN KAMATH</div>
+        </div>
+    </div>
+  </div>
+
+  <!-- RIGHT QUOTE -->
+  <div class="quote-wrapper">
+    <div class="quote-box">
+      <div class="quote">
+        “If I want to sell ice cream,<br>
+        I should invest in trees.”
+      </div>
+      <div class="quote-author">
+        – Late Shri Raghunandan Kamath<br>
+        – Founder, Naturals Ice Cream
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- OUR HISTORY SECTION -->
+<section class="history-section">
+  <div class="container-fluid">
+    <div class="row align-items-center">
+
+      <!-- LEFT ILLUSTRATION -->
+      <div class="col-md-6 history-left">
+        <img
+          src="https://naturalicecreams.in/wp-content/uploads/2026/01/Tree-To-Treat-Website_-Assets_Our-History-image-1463-%C3%97-1008-px.png"
+          alt="History Illustration"
+          class="history-img">
+      </div>
+
+      <!-- RIGHT CONTENT -->
+      <div class="col-md-6 history-right">
+
+       
+
+        <div class="history-content">
+          <h5>OUR HISTORY</h5>
+          <p>
+            Mr. Raghunandan Kamath, our founder, grew up assisting his father,
+            a mango vendor, in a small village in Mangalore. Soon, he fell in
+            love with the world of fruits. He learned the art of picking the
+            ripe fruit, plucking it, sorting it and preserving it. From very
+            early on, Mr. Kamath could always tell the perfect mango from the
+            not-so-perfect ones.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="idea-section">
+  <div class="container-fluid">
+    <div class="row ">
+
+      <!-- LEFT TEXT -->
+      <div class="col-md-6 idea-left text-center mt-5">
+        <h5>HIS IDEA</h5>
+        <p>
+          One day, he thought to himself, if ice creams can have fruit flavours,
+          why can’t they have real fruits? This idea slowly took root in his head.
+        </p>
+      </div>
+
+      <!-- RIGHT IMAGE -->
+      <div class="col-md-6 idea-right text-center">
+        <img src="https://naturalicecreams.in/wp-content/uploads/2026/01/Tree-To-Treat-Website_-Assets_His-Idea-image-1596-%C3%97-1381-px.png" class="idea-img" alt="His Idea">
+      </div>
+
+    </div>
+  </div>
+
+ 
+</section>
+
+
+<section class="idea-section">
+  <div class="container-fluid">
+    <div class="row align-items-center">
+
+      <!-- LEFT IMAGE -->
+      <div class="col-md-6 text-center">
+        <img src="https://naturalicecreams.in/wp-content/uploads/2026/01/Tree-To-Treat-Website_-Assets_The-answer-to-that-1536-%C3%97-1011-px.png" class="img-fluid">
+      </div>
+
+      <!-- RIGHT TEXT -->
+      <div class="col-md-6 position-relative">
+
+       
+
+        <div class="ms-5 text-dark textbox" style="max-width:280px;">
+          The answer to that question is what today we know as
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== HIS JOURNEY (TEXT LEFT / IMAGE RIGHT) ===== -->
+<section class="timeline-section">
+  <div class="container-fluid">
+    <div class="row align-items-start">
+
+      <!-- LEFT TEXT -->
+      <div class="lefttext col-md-6 text-center journey-left align-self-start mt-5">
+        <h5 class="text-dark">HIS JOURNEY</h5>
+        <p>
+          Mr. Raghunandan Kamath left his father’s business one day,
+          caught a train from Mangalore and came to Bombay with a
+          second-class ticket in his pocket and a first-rate idea in his mind.
+        </p>
+      </div>
+
+      <!-- RIGHT IMAGE -->
+      <div class="col-md-6 text-center">
+        <img src="https://naturalicecreams.in/wp-content/uploads/2026/01/Tree-To-Treat-Website_-Assets_His-Journey-image-673-%C3%97-641-px.png" class="img-fluid journey-img">
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+
+<!-- ===== NEXT BLOCK (IMAGE LEFT / TEXT RIGHT) ===== -->
+<section class="timeline-section">
+  <div class="container-fluid">
+    <div class="row align-items-center">
+
+      <!-- LEFT IMAGE -->
+      <div class="col-md-6 text-center">
+        <img src="https://naturalicecreams.in/wp-content/uploads/2026/01/Tree-To-Treat-Website_-Assets_Well-it-was-but-not-entirely-image-201-%C3%97-400-px.png" class="img-fluid">
+      </div>
+
+      <!-- RIGHT TEXT -->
+      <div class="col-md-6 right-text">
+        <p>
+          Well, it was, but not entirely. Mr. Kamath was unsure if people
+          would come to taste his original ice creams, but he was sure if
+          people came even once, they would keep coming back. So to entice
+          customers, he began his business with serving Pav Bhaji as the
+          main dish and the ice cream as an add on.
+        </p>
+      </div>
+
+    </div>
+  </div>
+
+ 
+</section>
+
+<section class="journey-section py-5">
+  <div class="container">
+    <div class="row align-items-start">
+
+      <!-- LEFT TEXT -->
+      <div class="col-md-5 text-center">
+        <p>
+          Mr. Kamath’s little eatery started attracting attention.
+          Soon it turned into a full-fledged ice cream parlour.
+          In fact, people started referring to us as the
+          ‘Ice Cream of Juhu Scheme’.
+        </p>
+      </div>
+
+     
+
+      <!-- RIGHT IMAGE -->
+      <div class="col-md-5 text-center">
+        <img src="https://naturalicecreams.in/wp-content/uploads/2026/01/Tree-To-Treat-Website_-Assets_Mr.-Kamaths-little-eatery-started-image-2045-%C3%97-1435-px.png" class="img-fluid" alt="">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="timeline-section">
+  <div class="container">
+
+    <!-- Row 1 -->
+    <div class="row align-items-center timeline-row">
+
+      <!-- LEFT IMAGE -->
+      <div class="col-md-5 text-center">
+        <img src="https://naturalicecreams.in/wp-content/uploads/2026/01/Tree-To-Treat-Website_-Assets_We-Started-With-Just-12-Flavours-image-1357-%C3%97-987-px.png" class="img-fluid">
+      </div>
+
+     
+      <!-- RIGHT TEXT -->
+      <div class="col-md-5">
+        <h5 class="text-dark">WE STARTED WITH JUST 12 FLAVOURS</h5>
+        <p>
+          Such was our demand that it caused frequent traffic jams in
+          the tiny by-lanes of Juhu. But the traffic jams felt like a
+          compliment to us and in 1994, we opened five more outlets.
+        </p>
+      </div>
+
+    </div>
+
+
+    <!-- Row 2 -->
+    <div class="row align-items-center timeline-row">
+
+      <!-- LEFT TEXT -->
+      <div class="col-md-5 text-center">
+        <p>
+          The love for Naturals spread to other cities too.
+          Keeping in mind the growing popularity, a unique
+          thermocol packaging was introduced.
+        </p>
+      </div>
+
+     
+
+      <!-- RIGHT IMAGE -->
+      <div class="col-md-5 text-center">
+        <img src="https://naturalicecreams.in/wp-content/uploads/2026/01/Tree-To-Treat-Website_-Assets_The-love-for-Naturals-spread-to-image-744-%C3%97-658-px-1.png" class="img-fluid">
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="final-story-section">
+  <div class="container-fluid">
+    <div class="row align-items-center">
+
+      <!-- LEFT IMAGE SIDE -->
+      <div class="col-md-6 image-wrapper">
+
+        <img src="https://naturalicecreams.in/wp-content/uploads/2026/01/Tree-To-Treat-Website_-Assets_The-love-for-Naturals-spread-to-image-744-%C3%97-658-px-copy.png" alt="family">
+
+        <div class="story-green-box">
+          <h1>FINALLY WE ARE HERE<br>AND THIS IS OUR STORY.</h1>
+        </div>
+
+      </div>
+
+      <!-- RIGHT TEXT SIDE -->
+      <div class="col-md-6">
+        <div class="story-text">
+          <h4 class="text-dark">BY NOW WE HAD FALLEN IN LOVE WITH BEING LOVED</h4>
+          <p>
+            We had to reach out to our fans from outside Mumbai and we started
+            expanding to other cities as well. Committed to keeping the quality
+            consistent, our growth was slow but steady. After all, we had to
+            make sure that every cup of Naturals ice cream was as original as
+            the one our first customers enjoyed in our very first outlet in
+            Juhu.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+       <!-- FOOTER -->
+  <footer class="text-light bg-dark">
+    <div class="container py-5">
+      <div class="row">
+
+        <!-- CONTACT US -->
+        <div class="col-md-3">
+          <h6 style="color:#9aa0a6;font-size:14px;letter-spacing:1px;font-weight:600;">
+            CONTACT US
+          </h6>
+
+          <p class="small">
+            Plot 55 ABCD & 56 D, Kandivali Industrial Estate,<br>
+            Charkop, Kandivali (W), Mumbai – 400 067.
+          </p>
+
+          <p class="small mb-1">
+            <a href="mailto:customercare@naturalicecreams.in"
+              style="color:#ffffff;text-decoration:none;transition:0.3s;" onmouseover="this.style.color='#3cb54a'"
+              onmouseout="this.style.color='#ffffff'">
+              <i class="bi bi-envelope"></i> customercare@naturalicecreams.in
+            </a>
+          </p>
+
+          <p class="small">
+            <a href="tel:8080801984" style="color:#ffffff;text-decoration:none;transition:0.3s;"
+              onmouseover="this.style.color='#3cb54a'" onmouseout="this.style.color='#ffffff'">
+              <i class="bi bi-telephone"></i> 8080801984
+            </a>
+          </p>
+        </div>
+
+        <div class="col-md-1 d-none d-md-block border-end"></div>
+
+        <!-- ABOUT NATURALS -->
+        <div class="col-md-2">
+          <h6 style="color:#9aa0a6;font-size:14px;letter-spacing:1px;font-weight:600;">ABOUT NATURALS</h6>
+          <ul class="list-unstyled">
+            <li><a href="Tree_To_Treat.html" style="color:#fff;text-decoration:none;transition:.3s;"
+                onmouseover="this.style.color='#3cb54a'" onmouseout="this.style.color='#fff'">Tree To Treat</a></li>
+            <li><a href="Our_Legacy.html" style="color:#fff;text-decoration:none;transition:.3s;"
+                onmouseover="this.style.color='#3cb54a'" onmouseout="this.style.color='#fff'">Our Legacy</a></li>
+            <li><a href="Franchise_Queries.html" style="color:#fff;text-decoration:none;transition:.3s;"
+                onmouseover="this.style.color='#3cb54a'" onmouseout="this.style.color='#fff'">Franchise Queries</a></li>
+          </ul>
+
+          <h6 style="color:#9aa0a6;font-size:14px;letter-spacing:1px;font-weight:600;">FRANCHISE QUERIES</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" style="color:#fff;text-decoration:none;transition:.3s;"
+                onmouseover="this.style.color='#3cb54a'" onmouseout="this.style.color='#fff'">Become a Business
+                Partner</a></li>
+            <li><a href="#" style="color:#fff;text-decoration:none;transition:.3s;"
+                onmouseover="this.style.color='#3cb54a'" onmouseout="this.style.color='#fff'">Franchise FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-1 d-none d-md-block border-end"></div>
+
+        <!-- OTHERS -->
+        <div class="col-md-2">
+          <h6 style="color:#9aa0a6;font-size:14px;letter-spacing:1px;font-weight:600;">OTHERS</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" style="color:#fff;text-decoration:none;transition:.3s;"
+                onmouseover="this.style.color='#3cb54a'" onmouseout="this.style.color='#fff'">Artist Collaboration</a>
+            </li>
+            <li><a href="Store_Locator.html" style="color:#fff;text-decoration:none;transition:.3s;"
+                onmouseover="this.style.color='#3cb54a'" onmouseout="this.style.color='#fff'">Store Locator</a></li>
+            <li><a href="#" style="color:#fff;text-decoration:none;transition:.3s;"
+                onmouseover="this.style.color='#3cb54a'" onmouseout="this.style.color='#fff'">CSR</a></li>
+            <li><a href="#" style="color:#fff;text-decoration:none;transition:.3s;"
+                onmouseover="this.style.color='#3cb54a'" onmouseout="this.style.color='#fff'">Legal</a></li>
+            <li><a href="#" style="color:#fff;text-decoration:none;transition:.3s;"
+                onmouseover="this.style.color='#3cb54a'" onmouseout="this.style.color='#fff'">Nutritional Info</a></li>
+            <li><a href="#" style="color:#fff;text-decoration:none;transition:.3s;"
+                onmouseover="this.style.color='#3cb54a'" onmouseout="this.style.color='#fff'">Careers</a></li>
+            <li><a href="#" style="color:#fff;text-decoration:none;transition:.3s;"
+                onmouseover="this.style.color='#3cb54a'" onmouseout="this.style.color='#fff'">Blogs</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-1 d-none d-md-block border-end"></div>
+
+        <!-- SHOP -->
+        <div class="col-md-2">
+          <h6 style="color:#9aa0a6;font-size:14px;letter-spacing:1px;font-weight:600;">SHOP</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" style="color:#fff;text-decoration:none;transition:.3s;"
+                onmouseover="this.style.color='#3cb54a'" onmouseout="this.style.color='#fff'">Round The Year</a></li>
+            <li><a href="#" style="color:#fff;text-decoration:none;transition:.3s;"
+                onmouseover="this.style.color='#3cb54a'" onmouseout="this.style.color='#fff'">Festive Special</a></li>
+            <li><a href="#" style="color:#fff;text-decoration:none;transition:.3s;"
+                onmouseover="this.style.color='#3cb54a'" onmouseout="this.style.color='#fff'">Seasonal</a></li>
+            <li><a href="#" style="color:#fff;text-decoration:none;transition:.3s;"
+                onmouseover="this.style.color='#3cb54a'" onmouseout="this.style.color='#fff'">No Added Sugar</a></li>
+            <li><a href="#" style="color:#fff;text-decoration:none;transition:.3s;"
+                onmouseover="this.style.color='#3cb54a'" onmouseout="this.style.color='#fff'">Berry Festival</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- SOCIAL ICONS -->
+      <div class="text-center mt-4">
+
+        <a href="#" style="display:inline-flex;align-items:center;justify-content:center;
+     width:42px;height:42px;background:#2b2d31;border-radius:50%;
+     color:#ffffff;margin:0 8px;transition:.3s;text-decoration:none;"
+          onmouseover="this.style.background='#ffffff'; this.style.color='#198754'"
+          onmouseout="this.style.background='#2b2d31'; this.style.color='#ffffff'">
+          <i class="bi bi-whatsapp"></i>
+        </a>
+
+        <a href="#" style="display:inline-flex;align-items:center;justify-content:center;
+     width:42px;height:42px;background:#2b2d31;border-radius:50%;
+     color:#ffffff;margin:0 8px;transition:.3s;text-decoration:none;"
+          onmouseover="this.style.background='#ffffff'; this.style.color='#198754'"
+          onmouseout="this.style.background='#2b2d31'; this.style.color='#ffffff'">
+          <i class="bi bi-instagram"></i>
+        </a>
+
+        <a href="#" style="display:inline-flex;align-items:center;justify-content:center;
+     width:42px;height:42px;background:#2b2d31;border-radius:50%;
+     color:#ffffff;margin:0 8px;transition:.3s;text-decoration:none;"
+          onmouseover="this.style.background='#ffffff'; this.style.color='#198754'"
+          onmouseout="this.style.background='#2b2d31'; this.style.color='#ffffff'">
+          <i class="bi bi-facebook"></i>
+        </a>
+
+        <a href="#" style="display:inline-flex;align-items:center;justify-content:center;
+     width:42px;height:42px;background:#2b2d31;border-radius:50%;
+     color:#ffffff;margin:0 8px;transition:.3s;text-decoration:none;"
+          onmouseover="this.style.background='#ffffff'; this.style.color='#198754'"
+          onmouseout="this.style.background='#2b2d31'; this.style.color='#ffffff'">
+          <i class="bi bi-youtube"></i>
+        </a>
+
+        <a href="#" style="display:inline-flex;align-items:center;justify-content:center;
+     width:42px;height:42px;background:#2b2d31;border-radius:50%;
+     color:#ffffff;margin:0 8px;transition:.3s;text-decoration:none;"
+          onmouseover="this.style.background='#ffffff'; this.style.color='#198754'"
+          onmouseout="this.style.background='#2b2d31'; this.style.color='#ffffff'">
+          <i class="bi bi-twitter-x"></i>
+        </a>
+
+        <a href="#" style="display:inline-flex;align-items:center;justify-content:center;
+     width:42px;height:42px;background:#2b2d31;border-radius:50%;
+     color:#ffffff;margin:0 8px;transition:.3s;text-decoration:none;"
+          onmouseover="this.style.background='#ffffff'; this.style.color='#198754'"
+          onmouseout="this.style.background='#2b2d31'; this.style.color='#ffffff'">
+          <i class="bi bi-linkedin"></i>
+        </a>
+
+      </div>
+       
+  </footer>
+</body>
+</html>
